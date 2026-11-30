@@ -3,14 +3,14 @@
   "title": "کرون سوئد",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-11-30 12:02:58",
+  "updated_at": "2026-11-30 12:48:03",
   "total_records": 1227,
   "latest": {
-    "timestamp": 1796027578,
+    "timestamp": 1796030283,
     "date": "2026-11-30",
-    "price": 29050,
-    "price_toman": 29050,
-    "price_irr": 290500
+    "price": 29010,
+    "price_toman": 29010,
+    "price_irr": 290100
   },
   "history": [
     {
@@ -8596,11 +8596,11 @@
       "price_irr": 295200
     },
     {
-      "timestamp": 1796027578,
+      "timestamp": 1796030283,
       "date": "2026-11-30",
-      "price": 29050,
-      "price_toman": 29050,
-      "price_irr": 290500
+      "price": 29010,
+      "price_toman": 29010,
+      "price_irr": 290100
     }
   ]
 }
