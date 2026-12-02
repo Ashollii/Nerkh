@@ -3,10 +3,10 @@
   "title": "مثقال طلا (آبشده)",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-02 05:47:34",
+  "updated_at": "2026-12-02 06:33:11",
   "total_records": 1226,
   "latest": {
-    "timestamp": 1796177854,
+    "timestamp": 1796180591,
     "date": "2026-12-02",
     "price": 111795000,
     "price_toman": 111795000,
@@ -10925,7 +10925,7 @@
       "price_irr": 1117950000
     },
     {
-      "timestamp": 1796177854,
+      "timestamp": 1796180591,
       "date": "2026-12-02",
       "price": 111795000,
       "price_toman": 111795000,
