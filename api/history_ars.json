@@ -3,14 +3,14 @@
   "title": "پزو آرژانتین",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-04 14:02:51",
+  "updated_at": "2026-12-04 14:47:21",
   "total_records": 1231,
   "latest": {
-    "timestamp": 1796380371,
+    "timestamp": 1796383041,
     "date": "2026-12-04",
-    "price": 188,
-    "price_toman": 188,
-    "price_irr": 1880
+    "price": 189,
+    "price_toman": 189,
+    "price_irr": 1890
   },
   "history": [
     {
@@ -8624,11 +8624,11 @@
       "price_irr": 1880
     },
     {
-      "timestamp": 1796380371,
+      "timestamp": 1796383041,
       "date": "2026-12-04",
-      "price": 188,
-      "price_toman": 188,
-      "price_irr": 1880
+      "price": 189,
+      "price_toman": 189,
+      "price_irr": 1890
     }
   ]
 }
