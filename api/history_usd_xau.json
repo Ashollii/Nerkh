@@ -3,12 +3,12 @@
   "title": "انس جهانی طلا",
   "unit": "دلار",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-17 18:34:37",
+  "updated_at": "2026-12-17 19:17:39",
   "total_records": 1237,
   "latest": {
-    "timestamp": 1797519877,
+    "timestamp": 1797522459,
     "date": "2026-12-17",
-    "price": 3670.15
+    "price": 3671.47
   },
   "history": [
     {
@@ -8520,9 +8520,9 @@
       "price": 3639.16
     },
     {
-      "timestamp": 1797519877,
+      "timestamp": 1797522459,
       "date": "2026-12-17",
-      "price": 3670.15
+      "price": 3671.47
     }
   ]
 }
