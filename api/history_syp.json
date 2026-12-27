@@ -3,14 +3,14 @@
   "title": "۱۰۰ لیر سوریه",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-27 15:29:59",
+  "updated_at": "2026-12-27 21:28:20",
   "total_records": 1254,
   "latest": {
-    "timestamp": 1798372799,
+    "timestamp": 1798394300,
     "date": "2026-12-27",
-    "price": 235780,
-    "price_toman": 235780,
-    "price_irr": 2357800
+    "price": 235220,
+    "price_toman": 235220,
+    "price_irr": 2352200
   },
   "history": [
     {
@@ -8785,11 +8785,11 @@
       "price_irr": 2364500
     },
     {
-      "timestamp": 1798372799,
+      "timestamp": 1798394300,
       "date": "2026-12-27",
-      "price": 235780,
-      "price_toman": 235780,
-      "price_irr": 2357800
+      "price": 235220,
+      "price_toman": 235220,
+      "price_irr": 2352200
     }
   ]
 }
